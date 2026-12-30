@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import type { PreviewStateMode } from '../hooks/usePreviewStateMode';
 import { copyTextToClipboard } from '../utils/clipboard';
-import { SplitIdLogo } from './SplitIdLogo';
+import { Logo } from './Logo';
 
 interface AppShellProps {
   title: string;
@@ -81,10 +81,7 @@ export function AppShell({
       <header className="app-header">
         <div className="app-container app-header__inner">
           <div className="app-header__left">
-            <Link to="/" className="brand-link" aria-label="Beranda splitId">
-              <SplitIdLogo />
-              <span className="wordmark">splitId</span>
-            </Link>
+            <Logo />
             {groupName ? (
               <span className="group-crumb">{groupName}</span>
             ) : null}

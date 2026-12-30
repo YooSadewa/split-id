@@ -49,8 +49,15 @@
   min-height: 44px;
 }
 
-.brand-mark {
+.brand-mark,
+.brand-logo {
   flex-shrink: 0;
+}
+
+.brand-logo {
+  display: block;
+  height: 32px;
+  width: auto;
 }
 
 .wordmark {

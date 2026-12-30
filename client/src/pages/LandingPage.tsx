@@ -2,8 +2,8 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties, type Mous
 import { Link } from 'react-router-dom';
 import { FaqSection } from '../components/FaqSection';
 import { HeroReceiptDemo } from '../components/HeroReceiptDemo';
+import { Logo } from '../components/Logo';
 import { SituationSwitcher } from '../components/SituationSwitcher';
-import { SplitIdLogo } from '../components/SplitIdLogo';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 
 type SectionId = 'cara-kerja' | 'situasi' | 'faq';
@@ -198,10 +198,7 @@ export function LandingPage() {
 
       <header className="site-header">
         <div className="container header-inner">
-          <Link to="/" className="brand-link" aria-label="splitId beranda">
-            <SplitIdLogo />
-            <span className="wordmark">splitId</span>
-          </Link>
+          <Logo />
 
           <nav className="site-nav" aria-label="Navigasi utama">
             {NAV_ITEMS.map((item) => {
@@ -313,10 +310,7 @@ export function LandingPage() {
       <footer className="site-footer">
         <div className="container footer-inner">
           <div className="footer-brand">
-            <Link to="/" className="brand-link" aria-label="splitId beranda">
-              <SplitIdLogo />
-              <span className="wordmark">splitId</span>
-            </Link>
+            <Logo />
             <p className="footer-tagline">Patungan beres, pertemanan awet.</p>
           </div>
           <ul className="footer-links">

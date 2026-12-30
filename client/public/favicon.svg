@@ -1,16 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none">
-  <rect width="24" height="24" rx="5" fill="#fafcf9" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" fill="none">
+  <rect width="56" height="56" rx="12" fill="#FAFDF9" />
+  <!-- Simplified split receipt icon (no small text lines) -->
   <path
-    d="M5 3.5H19V20.5L16 18.5L13 20.5L10 18.5L7 20.5L5 19V3.5Z"
-    stroke="#122b1e"
-    stroke-width="1.75"
-    stroke-linejoin="round"
+    d="M12 34V13C12 8.58 15.58 5 20 5H47V15.5L12 34Z"
+    fill="#103E24"
   />
   <path
-    d="M8.5 8.5H15.5M8.5 12H13.5"
-    stroke="#122b1e"
-    stroke-width="1.75"
-    stroke-linecap="round"
+    d="M9 39.5L44 21V50.5L40.5 47.6L37 50.5L33.5 47.6L30 50.5L26.5 47.6L23 50.5L19.5 47.6L16 50.5L12.5 47.6L9 50.5V39.5Z"
+    fill="#103E24"
   />
-  <circle cx="16.5" cy="12" r="2" fill="#bcef34" stroke="#122b1e" stroke-width="1.25" />
+  <rect x="26" y="40.5" width="13.5" height="3.5" rx="1.4" fill="#8EF803" />
 </svg>
