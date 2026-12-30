@@ -1,0 +1,20 @@
+{
+  "scanned": "2026-12-30",
+  "findings": {
+    "fonts": "Vite starter system-ui (client/src/index.css:12-14); user pinned Bricolage Grotesque + Plus Jakarta Sans",
+    "palette": "Vite starter #fff / #aa3bff (client/src/index.css:3-7); replaced with crisp white, dark pine green, bright electric lime in OKLCH",
+    "motion": "none installed; pure CSS transitions with reduced-motion fallback",
+    "spacing": "Tailwind v4 default 4pt + Hallmark scale in tokens.css",
+    "framework": "React 19 + Vite 8 + TypeScript + Tailwind CSS v4 + React Router v7 (client/package.json)"
+  },
+  "preserve": [
+    "React + Vite + TypeScript + Tailwind CSS v4 + React Router v7 in client/",
+    "PRODUCT.md voice and link-first split bill flows"
+  ],
+  "introduce": [
+    "Custom Live Thermal Ledger visual system",
+    "client/src/tokens.css and client/src/base.css",
+    "Interactive hero receipt demo on route / and /buat starter route",
+    "Hallmark stamp and gate compliance"
+  ]
+}

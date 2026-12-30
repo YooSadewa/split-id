@@ -1,0 +1,27 @@
+[
+ {
+  "shape": "Live Thermal Ledger",
+  "theme": "custom",
+  "axes": "light/grotesk-sans/chromatic-lime",
+  "hero": "asymmetric two-column with interactive thermal receipt",
+  "nav": "single-row edge-aligned masthead",
+  "footer": "compact wordmark and anchor links",
+  "imagery": "the product",
+  "photos": [],
+  "entry": "client/src/pages/LandingPage.tsx",
+  "fingerprint": "custom-live-thermal-ledger",
+  "sections": [
+   "hero",
+   "steps-ledger",
+   "situation-switcher",
+   "faq",
+   "closing-stub",
+   "footer"
+  ],
+  "signature": "interactive receipt demo in first screen",
+  "waived": [],
+  "prompt": "splitId landing page",
+  "date": "2026-12-30",
+  "mode": "build"
+ }
+]
